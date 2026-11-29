@@ -10,33 +10,38 @@
     "pypi_url": "https://pypi.org/project/git-unified-diff-parse/"
   },
   "downloads": {
-    "last_day": 2,
-    "last_week": 5,
-    "last_month": 17,
-    "last_180d": 196
+    "last_day": 1,
+    "last_week": 9,
+    "last_month": 23,
+    "last_180d": 198
   },
   "python_versions": [
     {
       "version": "Unknown",
-      "downloads": 15,
-      "percentage": 88.2
+      "downloads": 20,
+      "percentage": 87.0
     },
     {
       "version": "3.14",
       "downloads": 2,
-      "percentage": 11.8
+      "percentage": 8.7
+    },
+    {
+      "version": "3.13",
+      "downloads": 1,
+      "percentage": 4.3
     }
   ],
   "operating_systems": [
     {
       "os": "Unknown",
-      "downloads": 15,
-      "percentage": 88.2
+      "downloads": 20,
+      "percentage": 87.0
     },
     {
       "os": "Linux",
-      "downloads": 2,
-      "percentage": 11.8
+      "downloads": 3,
+      "percentage": 13.0
     }
   ]
 }
