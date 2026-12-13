@@ -11,32 +11,22 @@
   },
   "downloads": {
     "last_day": 0,
-    "last_week": 1,
-    "last_month": 15,
-    "last_180d": 177
+    "last_week": 3,
+    "last_month": 14,
+    "last_180d": 157
   },
   "python_versions": [
     {
       "version": "Unknown",
       "downloads": 14,
-      "percentage": 93.3
-    },
-    {
-      "version": "3.12",
-      "downloads": 1,
-      "percentage": 6.7
+      "percentage": 100.0
     }
   ],
   "operating_systems": [
     {
       "os": "Unknown",
       "downloads": 14,
-      "percentage": 93.3
-    },
-    {
-      "os": "Linux",
-      "downloads": 1,
-      "percentage": 6.7
+      "percentage": 100.0
     }
   ]
 }
