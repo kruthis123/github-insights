@@ -11,32 +11,37 @@
   },
   "downloads": {
     "last_day": 1,
-    "last_week": 5,
-    "last_month": 20,
-    "last_180d": 141
+    "last_week": 13,
+    "last_month": 29,
+    "last_180d": 149
   },
   "python_versions": [
     {
       "version": "Unknown",
-      "downloads": 18,
-      "percentage": 90.0
+      "downloads": 22,
+      "percentage": 75.9
+    },
+    {
+      "version": "3.12",
+      "downloads": 4,
+      "percentage": 13.8
     },
     {
       "version": "3.13",
-      "downloads": 2,
-      "percentage": 10.0
+      "downloads": 3,
+      "percentage": 10.3
     }
   ],
   "operating_systems": [
     {
       "os": "Unknown",
-      "downloads": 18,
-      "percentage": 90.0
+      "downloads": 22,
+      "percentage": 75.9
     },
     {
       "os": "Linux",
-      "downloads": 2,
-      "percentage": 10.0
+      "downloads": 7,
+      "percentage": 24.1
     }
   ]
 }

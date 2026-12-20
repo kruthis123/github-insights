@@ -10,23 +10,33 @@
     "pypi_url": "https://pypi.org/project/github-context-tools/"
   },
   "downloads": {
-    "last_day": 0,
-    "last_week": 3,
-    "last_month": 14,
-    "last_180d": 157
+    "last_day": 2,
+    "last_week": 9,
+    "last_month": 17,
+    "last_180d": 140
   },
   "python_versions": [
     {
       "version": "Unknown",
-      "downloads": 14,
-      "percentage": 100.0
+      "downloads": 15,
+      "percentage": 88.2
+    },
+    {
+      "version": "3.12",
+      "downloads": 2,
+      "percentage": 11.8
     }
   ],
   "operating_systems": [
     {
       "os": "Unknown",
-      "downloads": 14,
-      "percentage": 100.0
+      "downloads": 15,
+      "percentage": 88.2
+    },
+    {
+      "os": "Linux",
+      "downloads": 2,
+      "percentage": 11.8
     }
   ]
 }
